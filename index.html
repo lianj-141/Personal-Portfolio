@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frontend Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Using Inter font for a professional look -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Main content box -->
+    <main class="container">
+        <!-- Header -->
+        <header class="site-header">
+            <div class="logo"><span class="logo-box"></span> your name</div>
+            <nav class="site-nav">
+                <a href="#">Home</a>
+                <a href="#">Projects</a>
+                <a href="#">Articles</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1>Frontend Developer</h1>
+            <p>HTML & CSS portfolio with responsive layout vs design structure</p>
+        </section>
+
+        <!-- 3-Column Content -->
+        <section class="resume-grid">
+            <!-- Projects Column -->
+            <article class="column">
+                <h2 class="column-header">Projects</h2>
+                <div class="column-content">
+                    <ul class="project-list">
+                        <li>HTML Only Portfolio</li>
+                        <li>Calculator</li>
+                        <li>Quiz App</li>
+                        <li>Countdown Timer</li>
+                        <li>Product Upcoming Page</li>
+                    </ul>
+                </div>
+            </article>
+
+            <!-- Work Experience Column -->
+            <article class="column">
+                <h2 class="column-header">Work Experience</h2>
+                <div class="column-content">
+                    <div class="job-item">
+                        <h3>roadmap.sh</h3>
+                        <p>Solved all the frontend projects</p>
+                        <a href="#">Visit my Profile</a>
+                    </div>
+
+                    <div class="job-item">
+                        <h3>OpenSource Work</h3>
+                        <p>Contributed to 50 opensource projects. Made my own projects with 200 GitHub Stars.</p>
+                        <a href="#">Visit my GitHub Profile</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Education Column -->
+            <article class="column">
+                <h2 class="column-header">Education</h2>
+                <div class="column-content education-content">
+                    <p class="education-intro">
+                        Graduated with 3.76 out of 4 CGPA. Won Acme Hackathon. Organized 30 sessions.
+                    </p>
+                    <p style="margin-bottom: 10px; font-weight: 500;">Courses I took:</p>
+                    <ul class="course-list">
+                        <li>Object Oriented Programming</li>
+                        <li>Data Structures and Algorithms</li>
+                        <li>Web Engineering</li>
+                        <li>Artificial Intelligence</li>
+                        <li>Human Computer Interaction</li>
+                        <li>Computer Graphics</li>
+                        <li>Database Management Systems</li>
+                        <li>Distributed Database Systems</li>
+                        <li>Discreet Mathematics</li>
+                    </ul>
+                </div>
+            </article>
+        </section>
+
+        <!-- Reviews Section -->
+        <section class="reviews-section">
+            <h2>Reviews from my Teachers</h2>
+            <div class="reviews-container">
+                <div class="review-card">
+                    <p class="review-text">"John doe was a brilliant student; always stood out with his assignments."
+                    </p>
+                    <div class="reviewer-info">
+                        Jane Doe<br>
+                        <span style="font-weight: 400; color: #777;">Assistant Professor</span>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <p class="review-text">"He has a keen eye for design and writes very clean code. Highly
+                        recommended."</p>
+                    <div class="reviewer-info">
+                        John Smith<br>
+                        <span style="font-weight: 400; color: #777;">Senior Lecturer</span>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <p class="review-text">"Consistently delivered projects ahead of schedule with great attention to
+                        detail."</p>
+                    <div class="reviewer-info">
+                        Emily White<br>
+                        <span style="font-weight: 400; color: #777;">Dean of CS</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section" id="contact">
+            <h2>Contact Me</h2>
+            <form class="contact-form" action="#" method="POST">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        &copy; all rights reserved 2025
+    </footer>
+</body>
+
+</html>
